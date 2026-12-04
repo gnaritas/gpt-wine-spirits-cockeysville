@@ -31,7 +31,7 @@ Bank entry, 2026-12-04. Card t_0328debb. Pre-open teaser site — BUILT, DEPLOYE
 ## Registry / ledger
 - No pitch sent (photos gate) — registry untouched for this slug; NO registry rows written.
 - Inbox cap note: hello@cafespice.com will carry EXACTLY two lane pitches (Spicy Olive + GPT Wine & Spirits) — cap 2/2; third business on this inbox = park + flag state card, never send.
-- Ledger UNCHANGED by this build: PITCHED 151 | PAID 0 | DELIVERED 0 | OPTOUT 5 | NO 122 (registry∩lane.db recount at build close; canonical source = registry).
+- Ledger UNCHANGED by this build (no pitch sent). Canonical registry recount 2026-12-04 ~02:05 EST: PITCHED 151 (all rows carry msg_id; +2 pitch_resourced reported parenthetically) | PAID 0 | DELIVERED 0 | OPTOUT 5 | NO 125. Supersedes the 122 NO on the sibling card (that figure was a registry∩lane.db intersection; canonical authority = raw registry recount).
 - Site banked +1 (deploys row via sites_agency_state.py set deploy + export/verify IDENTICAL).
 
 ## Teardown bar (if pitch seat ever dies)
