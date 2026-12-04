@@ -34,6 +34,7 @@ ul{margin:0;padding:0;list-style:none}
 .brand em{font-style:normal;font-family:var(--sans);font-weight:500;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--champ);margin-left:2px}
 .bmark{flex:none}
 .top nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,24px)}
+@media (max-width:640px){.top nav{width:100%;justify-content:space-between}}
 .top nav a{color:var(--cream);text-decoration:none;font-size:.95rem;font-weight:500}
 .top nav a:hover{color:var(--champ)}
 .navcta{border:1.5px solid var(--champ);border-radius:8px;padding:7px 14px;color:var(--champ) !important}
@@ -116,4 +117,4 @@ ul{margin:0;padding:0;list-style:none}
 .fnav{margin:0 0 1em}
 .fnav a{color:var(--cream);text-decoration:none;font-size:.92rem}
 .fnav a:hover{color:var(--champ)}
-.fine{margin:0;color:var(--faint);font-size:.82rem}
+.fine{margin:0;color:var(--dimd);font-size:.82rem}
